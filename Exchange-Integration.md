@@ -13,16 +13,20 @@ This setup provides the steps to:
 
 ### Install dag4 wallet
 
-npm install @stardust-collective/dag4-wallet
+npm install @stardust-collective/dag4
+
+OR
+
+yarn add @stardust-collective/dag4
 
 JS
 ```node
-var dag = require('@stardust-collective/dag4-wallet');
+var dag = require('@stardust-collective/dag4');
 ```
 
 TypeScript
 ```ts
-import { dag } from '@stardust-collective/dag4-wallet';
+import { dag } from '@stardust-collective/dag4';
 ```
 
 Configure Network

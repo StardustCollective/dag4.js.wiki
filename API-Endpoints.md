@@ -10,7 +10,7 @@ http://apidoc-dev.constellationnetwork.io.s3-website-us-west-1.amazonaws.com/nod
 
 You may also use the [DAG4.js](https://github.com/StardustCollective/dag4.js) library which provides a convenient wrapper around these APIs.
 
-`hgNode = dag.network.node(NODE_URL);`
+`hgNode = dag.network.validatorNode(NODE_URL);`
 
 `hgNode.getAddressBalance(DAG_ADDRESS)`
 

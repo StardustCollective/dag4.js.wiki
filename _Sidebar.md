@@ -2,6 +2,7 @@
   * [API Endpoints](./API-Endpoints)
     * [Block Explorer API](./API-Endpoints%3A-Block-Explorer-API)
     * [Node API](./API-Endpoints%3A-Node-API)
+    * [Load Balancer API](./API-Endpoints%3A-Load-Balancer-API)
   * [Exchange Integration](./Exchange-Integration)
   * [Overview](./Overview)
 

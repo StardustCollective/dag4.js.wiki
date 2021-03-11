@@ -4,7 +4,7 @@ A load balancer is an optional service. It provides convenient services to the n
 
 Interact with the Load Balancer as you would a node using the end-points defined here: 
 
-http://apidoc-dev.constellationnetwork.io.s3-website-us-west-1.amazonaws.com/node-public
+http://apidoc.constellationnetwork.io/node-public/
 
 You may also use the [DAG4.js](https://github.com/StardustCollective/dag4.js) library which provides a convenient wrapper around these APIs.
 

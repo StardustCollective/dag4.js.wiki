@@ -4,9 +4,9 @@
 
 They'll always be free and a fee is always going to be optional in order to prioritize a transaction. In case of a saturated network these may come in handy. But we don't predict that being the case at this point.
 
-**2. Is there any way to pre-sign a transaction and send it to a node via an api so we don't need to host our own node since we will be relying on a third party block explorer for most data anyway?**
+**2. Is there any way to pre-sign a transaction and send it to a node via an api so we don't need to host our own node since we will be relying on a third-party block explorer for most data anyway?**
 
-Yes. All transactions can be created offline and then sent to the network. See the details regarding ​how to create a transaction​.
+Yes. All transactions can be created offline (or online) and then sent to the network. 
 
 **3. How do I monitor transfers in (deposits)?**
 

@@ -5,6 +5,7 @@
     * [Block Explorer API](./API-Endpoints%3A-Block-Explorer-API)
     * [Node API](./API-Endpoints%3A-Node-API)
   * [Exchange Integration](./Exchange-Integration)
+    * [Test-Cluster](./Exchange-Integration%3A-Test-Cluster)
     * [FAQ](./Exchange-Integration%3AFAQ)
   * [Node Setup Guide](./Node-Setup-Guide)
 

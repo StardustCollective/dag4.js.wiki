@@ -1,9 +1,9 @@
   * [Home](./Home)
   * [Glossary](./Glossary)
   * [API Endpoints](./API-Endpoints)
+    * [Load Balancer API](./API-Endpoints%3A-Load-Balancer-API)
     * [Block Explorer API](./API-Endpoints%3A-Block-Explorer-API)
     * [Node API](./API-Endpoints%3A-Node-API)
-    * [Load Balancer API](./API-Endpoints%3A-Load-Balancer-API)
   * [Exchange Integration](./Exchange-Integration)
   * [Node Setup Guide](./Node-Setup-Guide)
 

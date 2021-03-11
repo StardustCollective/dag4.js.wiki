@@ -54,9 +54,9 @@ const privKey: string = dag.keyStore.generatePrivateKey();
 ```ts
 const dagAddress: string = dag.keyStore.getDagAddressFromPrivateKey(privKey);
 ```
-## Sign transactions offline
-Some security models require keeping signing keys, and thus the signing process, separated from transaction creation and network broadcast.
-### To sign a transaction offline
+## Sign transactions online or offline
+Some security models require keeping signing keys, and thus the signing process, separated from transaction creation and network broadcast. Creating a transaction on Hypergraph is no different for online or offline. 
+### To sign a transaction
 ```ts
 const tx = dag.account.generateSignedTransaction(toAddress, amount, fee)
 ```

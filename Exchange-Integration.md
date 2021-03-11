@@ -7,7 +7,6 @@ This guide describes how to add Constellation's native token DAG to your exchang
 This setup provides the steps to:
 
 * Establish a connection to the Constellation mainnet cluster to get data and submit transfer transactions
-* Download and keep full records of historical blocks
 * Monitor and track transactions to confirmation
 * Handle transaction failures and retries
 
@@ -61,6 +60,8 @@ Some security models require keeping signing keys, and thus the signing process,
 ```ts
 const tx = dag.account.generateSignedTransaction(toAddress, amount, fee)
 ```
+
+Please note that the network will need to keep a proper transaction chain. Transactions must be sent in the same order in which they were created from a single address; otherwise, they will face rejection. Every address state maintains an ordinal value and will be used to enforce this rule.
 
 ### Submit signed transactions to the network
 ```ts

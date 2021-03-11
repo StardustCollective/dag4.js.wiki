@@ -1,4 +1,5 @@
   * [Home](./Home)
+  * [Glossary](./Glossary)
   * [API Endpoints](./API-Endpoints)
     * [Block Explorer API](./API-Endpoints%3A-Block-Explorer-API)
     * [Node API](./API-Endpoints%3A-Node-API)

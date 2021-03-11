@@ -44,21 +44,25 @@ Get Latest Snapshot and Height
 dag.network.blockExplorerApi.getLatestSnapshot()
 ```
 ## Setting up Deposit Accounts
-You may create a unique deposit account for each user.
+
+DAG4 uses the npm module `ethereumjs-wallet`, to generate private keys.
+
+### Generate a unique private key
 ```ts
 const privKey: string = dag.keyStore.generatePrivateKey();
-
-//provide deposit DAG address to user
+```
+### Get the deposit DAG address 
+```ts
 const dagAddress: string = dag.keyStore.getDagAddressFromPrivateKey(privKey);
 ```
-## Signing Transactions Offline
+## Sign transactions offline
 Some security models require keeping signing keys, and thus the signing process, separated from transaction creation and network broadcast.
-```ts
-dag.account.generateSignedTransaction(toAddress, amount, fee)
-```
 ### To sign a transaction offline
+```ts
+const tx = dag.account.generateSignedTransaction(toAddress, amount, fee)
+```
 
-### Submitting Offline Signed Transactions to the Network
+### Submit signed transactions to the network
 ```ts
 dag.network.loadBalancerApi.postTransaction(tx);
 ```

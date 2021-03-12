@@ -61,7 +61,7 @@ Some security models require keeping signing keys, and thus the signing process,
 const tx = dag.account.generateSignedTransaction(toAddress, amount, fee)
 ```
 
-Please note that the network will need to keep a proper transaction chain. Transactions from the same address must be sent in the same order in which they were created; otherwise, they will face rejection. Every address state maintains an ordinal value and will be used to enforce this rule.
+Please note that the network will need to keep a proper transaction chain order. Transactions from the same address must be sent in the same order in which they were created; otherwise, they will face rejection. Every address state maintains an ordinal value and will be used to enforce this rule.
 
 ### Submit signed transactions to the network
 ```ts

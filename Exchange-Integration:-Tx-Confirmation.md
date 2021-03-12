@@ -38,11 +38,11 @@ http://lb.exchanges.constellationnetwork.io:9000/transaction/d4dc1ae964bdb4c3b03
 null
 ```
 
-At this point the tx is on its way to the block explorer.
+At this point, the tx is on its way to the block explorer.
 
-# Confirmation
+# Transaction finality
 
-A transaction is considered confirmed when it is available from the block explorer.
+A transaction is considered confirmed when it reaches the block explorer. From this point, the state cannot be changed.
 
 ```ts
 dag.network.blockExplorerApi.getTransaction(txHash);

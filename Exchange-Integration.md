@@ -8,7 +8,6 @@ This setup provides the steps to:
 
 * Establish a connection to the Constellation mainnet cluster to get data and submit transfer transactions
 * Monitor and track transactions to confirmation
-* Handle transaction failures and retries
 
 ### Install dag4 wallet
 

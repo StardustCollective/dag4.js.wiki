@@ -25,4 +25,4 @@ Note: transaction in this state is confirmed!
 
 **5. I see fees need to be passed to send a transaction. How are fees calculated? I see no way to calculate current network congestion and get a fee estimate.**
 
-Don't worry about fee's for now. These are mostly intended for big data feeds. For token transactions, they are not needed.
+Don't worry about fees for now. These are mostly intended for big data feeds. For token transactions, they are not needed.

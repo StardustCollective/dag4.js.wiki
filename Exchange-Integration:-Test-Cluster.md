@@ -2,7 +2,8 @@
 
 There is a special cluster environment established for onboarding exchanges.
 
-## Exchange test cluster
+## Exchange test cluster (Ceres test network)
+
 
 ### Load Balancer
 

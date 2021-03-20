@@ -13,6 +13,8 @@ Block Explorer: https://api-be.exchanges.constellationnetwork.io
 
 ### API Specs
 
+The swagger API specs are the same as mainnet. 
+
 Load Balancer:: http://apidoc.constellationnetwork.io/node-public/
 
 Block Explorer: http://apidoc.constellationnetwork.io/block-explorer/

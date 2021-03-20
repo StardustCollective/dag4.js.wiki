@@ -5,19 +5,17 @@ There is a special cluster environment established for onboarding exchanges.
 ## Exchange test cluster (Ceres test network)
 
 
-### Load Balancer
+### Network URLs
 
-URL: http://lb.exchanges.constellationnetwork.io:9000
+Load Balancer: http://lb.exchanges.constellationnetwork.io:9000
 
-Swagger Docs: http://apidoc.constellationnetwork.io/node-public/
+Block Explorer: https://api-be.exchanges.constellationnetwork.io
 
+### API Specs
 
-### Block Explorer 
+Load Balancer:: http://apidoc.constellationnetwork.io/node-public/
 
-Url: https://api-be.exchanges.constellationnetwork.io
-
-Swagger Docs: http://apidoc.constellationnetwork.io/block-explorer/
-
+Block Explorer: http://apidoc.constellationnetwork.io/block-explorer/
 
 ### Configure  
 ```ts

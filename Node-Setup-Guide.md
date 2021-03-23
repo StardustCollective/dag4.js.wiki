@@ -1,4 +1,4 @@
-Here is a step-by-step guide on how to get a Validator Node setup and connected to the Constellation network. 
+Here is a step-by-step guide on how to get a Validator Node set up and connected to the Constellation network. 
 
 Please note that any node that connects to Mainnet will need to have 250,000.00 $DAG tokens in the connected node wallet as collateral. The guide on how to create and connect a wallet can be found in step 2 below.
 

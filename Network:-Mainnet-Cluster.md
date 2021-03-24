@@ -1,4 +1,3 @@
-# Mainnet cluster
 
 ## Network URLs
 Load Balancer: http://lb.constellationnetwork.io:9000

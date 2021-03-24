@@ -1,3 +1,5 @@
+## Cluster Info
+http://lb.constellationnetwork.io:9000/cluster/info
 
 ## Network URLs
 Load Balancer: http://lb.constellationnetwork.io:9000

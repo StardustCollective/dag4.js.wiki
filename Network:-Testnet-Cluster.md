@@ -6,6 +6,15 @@ Load Balancer: http://lb.exchanges.constellationnetwork.io:9000
 
 Block Explorer: https://api-be.exchanges.constellationnetwork.io
 
+### DAG4 Configure
+```ts
+  dag.network.config({
+    id: 'ceres',
+    beUrl: 'https://api-be.exchanges.constellationnetwork.io',
+    lbUrl: 'http://lb.exchanges.constellationnetwork.io:9000'
+  })
+```
+
 ### API Specs
 
 The swagger API specs are the same as mainnet. 

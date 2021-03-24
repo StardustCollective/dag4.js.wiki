@@ -2,17 +2,11 @@
 
 Hypergraph nodes and the block explorer accept HTTP requests.
 
-## Mainnet cluster
+## Mainnet cluster (main)
 
-### Load Balancer
-
-URL: http://lb.constellationnetwork.io:9000
-
-Swagger Docs: http://apidoc.constellationnetwork.io/node-public/
+* [Network:-Mainnet-Cluster](./Network%3A-Mainnet-Cluster)
 
 
-### Block Explorer 
+## Testnet cluster (ceres)
 
-Url: https://block-explorer.constellationnetwork.io/
-
-Swagger Docs: http://apidoc.constellationnetwork.io/block-explorer/
+* [Network:-Testnet-Cluster](./Network%3A-Testnet-Cluster)

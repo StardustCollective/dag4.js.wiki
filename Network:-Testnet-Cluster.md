@@ -1,4 +1,4 @@
-# Testnet cluster (ceres)
+Testnet cluster (ceres)
 
 ## Network URLs
 Load Balancer: http://lb.exchanges.constellationnetwork.io:9000

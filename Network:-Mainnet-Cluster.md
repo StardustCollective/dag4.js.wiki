@@ -4,7 +4,7 @@ http://lb.constellationnetwork.io:9000/cluster/info
 ## Network URLs
 Load Balancer: http://lb.constellationnetwork.io:9000
 
-Block Explorer: https://block-explorer.constellationnetwork.io/
+Block Explorer: https://block-explorer.constellationnetwork.io
 
 ## API Specs
 

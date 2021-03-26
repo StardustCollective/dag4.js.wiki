@@ -5,7 +5,7 @@ dag4.account.loginPrivateKey(accountPrivateKey);
 ```
 
 ### Generate and sign a transaction
-The **amount** is a floating-point number that will be normalized to a Big Integer to include 8 decimals. i.e 1234.1234 -> 123412345678
+The **amount** is a floating-point number that will be normalized to a Big Integer to include 8 decimals. i.e 1234.12345678 -> 123412345678
 
 The **fee** is an integer, zero or greater. It will also be normalized to include 8 decimals. i.e. 1 -> 100000000
 

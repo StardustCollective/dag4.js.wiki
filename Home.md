@@ -8,6 +8,12 @@ This guide describes the DAG4 Javascript API for Constellation's Hypergraph netw
 
 ### Installation
 
+#### npm
+
+```bash
+$ npm install @stardust-collective/dag4
+```
+
 #### Yarn
 
 ```bash

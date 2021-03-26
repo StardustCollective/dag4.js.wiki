@@ -5,8 +5,17 @@ dag4.account.loginPrivateKey(accountPrivateKey);
 ```
 
 ### Generate and sign a transaction
+The **amount** is a floating-point number that will be normalized to a Big Integer to include 8 decimals. i.e 1234.1234 -> 123412345678
+
+The **fee** is an integer, zero or greater. It will also be normalized to include 8 decimals. i.e. 1 -> 100000000
+
+The smallest non-zero fee is 1e-8 or 0.00000001
+
+Every account is allowed one free transaction per snapshot. Set the fee to zero.
+
+If the same account is used to send out many transactions at once, for each transaction, set the fee to the smallest non-zero value of 1e-8. This will allow all transactions to be prioritized ahead of "the free" txs and potentially processed in the same snapshot. 
 ```ts
-const tx = dag4.account.generateSignedTransaction(toAddress, amount, fee)
+const tx = dag4.account.generateSignedTransaction(toAddress, amount, fee);
 ```
 
 ### Post the transaction to the network

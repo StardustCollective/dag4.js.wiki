@@ -15,12 +15,17 @@ Every account is allowed one free transaction per snapshot. Set the fee to zero.
 
 If the same account is used to send out many transactions at once, for each transaction, set the fee to the smallest non-zero value of 1e-8. This will allow all transactions to be prioritized ahead of "the free" txs and potentially processed in the same snapshot. 
 ```ts
-const tx = dag4.account.generateSignedTransaction(toAddress, amount, fee);
+generateSignedTransaction(toAddress: string, amount: number, fee?: number): Promise<any>;
+
+//Send 10 DAG with a zero fee 
+const tx = dag4.account.generateSignedTransaction('DAG2DL7hDawRoVUqvE5ycyg35K3sEDkRt4LQjfb2', 10, 0);
 ```
 
 ### Post the transaction to the network
 ```ts
-dag4.network.loadBalancerApi.postTransaction(tx);
+postTransaction(tx): Promise<string>;
+
+const hash = await dag4.network.loadBalancerApi.postTransaction(tx);
 ```
 
 ### Monitor the transaction for acceptance into the Validator Node.
@@ -50,7 +55,7 @@ See the DAG4.js [Wallet Demo][wallet-demo] for more detailed monitoring
 ### Provide a link to dag-explorer
 Users can monitor the pending transaction
 
-```bash
+```
 https://www.dagexplorer.io/search?term=TX_HASH
 ```
 

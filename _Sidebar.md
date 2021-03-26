@@ -9,6 +9,7 @@
   * [Exchange Integration](./Exchange-Integration)
     * [Test Cluster (Ceres)](./Exchange-Integration%3A-Test-Cluster)
     * [Tx Confirmation](./Exchange-Integration%3A-Tx-Confirmation)
+    * [Withdraws](./Exchange-Integration%3A-Withdraws)
     * [FAQ](./Exchange-Integration%3AFAQ)
   * [Validator Node Setup Guide](./Node-Setup-Guide)
 

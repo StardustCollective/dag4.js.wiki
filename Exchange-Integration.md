@@ -57,6 +57,11 @@ const dagAddress: string = dag4.keyStore.getDagAddressFromPrivateKey(privKey);
 Some security models require keeping signing keys, and thus the signing process, separated from transaction creation and network broadcast. Creating a transaction on Hypergraph is no different for online or offline. 
 ### To sign a transaction
 ```ts
+
+//Unlock the wallet with the private key
+dag4.account.loginPrivateKey(accountPrivateKey);
+
+//Generate a signed transaction
 const tx = dag4.account.generateSignedTransaction(toAddress, amount, fee)
 ```
 

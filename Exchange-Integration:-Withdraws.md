@@ -13,7 +13,7 @@ The smallest non-zero fee is 1e-8 or 0.00000001
 
 Every account is allowed one free transaction per snapshot. Set the fee to zero.
 
-If the same account is used to send out many transactions at once, for each transaction, set the fee to the smallest non-zero value of 1e-8. This will allow all transactions to be prioritized ahead of "the free" txs and potentially processed in the same snapshot. 
+If the same account is used to send more than one transaction at once, for each transaction, set the fee to the smallest non-zero value of 1e-8. This will allow all transactions to be prioritized ahead of "the free" txs and potentially processed in the same snapshot. 
 ```ts
 generateSignedTransaction(toAddress: string, amount: number, fee?: number): Promise<any>;
 

@@ -27,7 +27,27 @@ postTransaction(tx): Promise<string>;
 
 const hash = await dag4.network.loadBalancerApi.postTransaction(tx);
 ```
+### Transfer DAG alternative
 
+If it's not necessary to generate the signed transaction offline, the transferDag method can be used that combines the two above methods and provides a PendingTx response.
+
+```ts
+transferDag(toAddress: string, amount: number, fee?: number): Promise<PendingTx>;
+
+const pendingTx = dag4.account.transferDag('DAG2DL7hDawRoVUqvE5ycyg35K3sEDkRt4LQjfb2', 10, 0);
+
+type PendingTx = {
+  hash: string;
+  sender: string;
+  receiver: string;
+  amount: number;
+  ordinal: number;
+  status: 'POSTED' | 'MEM_POOL' | 'DROPPED' | 'CHECKPOINT_ACCEPTED' | 'GLOBAL_STATE_PENDING' | 'CONFIRMED';
+  pending?: boolean;
+  pendingMsg?: string;
+  timestamp: number;
+}
+```
 ### Monitor the transaction for acceptance into the Validator Node.
 
 ```ts

@@ -8,7 +8,7 @@ http://apidoc.constellationnetwork.io/node-public/
 
 You may also use the [DAG4.js](https://github.com/StardustCollective/dag4.js) library which provides a convenient wrapper around these APIs.
 
-`hgNode = dag.network.loadBalancer("http://lb.constellationnetwork.io:9000");`
+`hgNode = dag4.network.loadBalancer("http://lb.constellationnetwork.io:9000");`
 
 `hgNode.getClusterInfo()`
 

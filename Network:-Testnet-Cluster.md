@@ -8,7 +8,7 @@ Block Explorer: https://api-be.exchanges.constellationnetwork.io
 
 ### DAG4 Configure
 ```ts
-  dag.network.config({
+  dag4.network.config({
     id: 'ceres',
     beUrl: 'https://api-be.exchanges.constellationnetwork.io',
     lbUrl: 'http://lb.exchanges.constellationnetwork.io:9000'

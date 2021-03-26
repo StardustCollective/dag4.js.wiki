@@ -3,7 +3,7 @@
 When a transaction is sent to a node the payload response will include the tx hash that can be used to monitor and track the tx to confirmation.
 
 ```ts
-dag.network.loadBalancerApi.postTransaction(tx);
+dag4.network.loadBalancerApi.postTransaction(tx);
 ```
 Response
 ```
@@ -19,7 +19,7 @@ Response
 Check with the Load Balancer that tx transaction has been accepted correctly.
 
 ```ts
-dag.network.loadBalancerApi.checkTransaction(txHash);
+dag4.network.loadBalancerApi.checkTransaction(txHash);
 ```
 http://lb.exchanges.constellationnetwork.io:9000/transaction/d4dc1ae964bdb4c3b03840a0d04e1521de9d2c5de7f3e89766b5b0af3e1ef54e
 ```
@@ -31,7 +31,7 @@ http://lb.exchanges.constellationnetwork.io:9000/transaction/d4dc1ae964bdb4c3b03
 Keep checking this API until it returns null
 
 ```ts
-dag.network.loadBalancerApi.checkTransaction(txHash);
+dag4.network.loadBalancerApi.checkTransaction(txHash);
 ```
 http://lb.exchanges.constellationnetwork.io:9000/transaction/d4dc1ae964bdb4c3b03840a0d04e1521de9d2c5de7f3e89766b5b0af3e1ef54e
 ```
@@ -45,7 +45,7 @@ At this point, the tx is on its way to the block explorer.
 A transaction is considered confirmed when it reaches the block explorer. From this point, the state cannot be changed.
 
 ```ts
-dag.network.blockExplorerApi.getTransaction(txHash);
+dag4.network.blockExplorerApi.getTransaction(txHash);
 ```
 
 Example:

@@ -21,11 +21,11 @@ Block Explorer: http://apidoc.constellationnetwork.io/block-explorer/
 
 ### Configure  
 ```ts
-import { dag } from '@stardust-collective/dag4';
+import { dag4 } from '@stardust-collective/dag4';
 import fetch from 'node-fetch';
 
-dag.di.useFetchHttpClient(fetch);
-dag.network.config({
+dag4.di.useFetchHttpClient(fetch);
+dag4.network.config({
    beUrl: 'https://api-be.exchanges.constellationnetwork.io',
    lbUrl: 'http://lb.exchanges.constellationnetwork.io:9000'
 })
@@ -33,7 +33,7 @@ dag.network.config({
 
 Get Address Balance
 ```ts
-dag.network.loadBalancerApi.getAddressBalance('DAG3UTHtK5949n4tTySopeihy5iWMdaxDQQWA3WV');
+dag4.network.loadBalancerApi.getAddressBalance('DAG3UTHtK5949n4tTySopeihy5iWMdaxDQQWA3WV');
 
 RESULTS
 {
@@ -49,7 +49,7 @@ RESULTS
 
 Get Latest Snapshot and Height
 ```ts
-dag.network.blockExplorerApi.getLatestSnapshot();
+dag4.network.blockExplorerApi.getLatestSnapshot();
 
 RESULTS
 {

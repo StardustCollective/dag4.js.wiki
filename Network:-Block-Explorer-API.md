@@ -6,7 +6,7 @@ http://apidoc.constellationnetwork.io/block-explorer/
 
 The [DAG4.js](https://github.com/StardustCollective/dag4.js) library also provides a convenient wrapper around these APIs too.
 
-`blockExplorer = dag.network.blockExplorer(BLOCK_EXPLORER_URL);`
+`blockExplorer = dag4.network.blockExplorer(BLOCK_EXPLORER_URL);`
 
 `blockExplorer.getTransactionsByAddress(DAG_ADDRESS)`
 

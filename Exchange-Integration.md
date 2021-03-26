@@ -19,27 +19,27 @@ yarn add @stardust-collective/dag4
 
 JS
 ```node
-var dag = require('@stardust-collective/dag4');
+var { dag4 } = require('@stardust-collective/dag4');
 ```
 
 TypeScript
 ```ts
-import { dag } from '@stardust-collective/dag4';
+import { dag4 } from '@stardust-collective/dag4';
 ```
 
 Configure Network
 ```ts
 import fetch from 'node-fetch';
 
-dag.di.useFetchHttpClient(fetch);
-dag.network.config({
+dag4.di.useFetchHttpClient(fetch);
+dag4.network.config({
    beUrl: 'https://block-explorer.constellationnetwork.io',
    lbUrl: 'http://lb.constellationnetwork.io:9000'
 })
 ```
 Get Latest Snapshot and Height
 ```ts
-dag.network.blockExplorerApi.getLatestSnapshot()
+dag4.network.blockExplorerApi.getLatestSnapshot()
 ```
 ## Setting up Deposit Accounts
 
@@ -47,22 +47,22 @@ DAG4 uses the npm module `ethereumjs-wallet`, to generate private keys.
 
 ### Generate a unique private key
 ```ts
-const privKey: string = dag.keyStore.generatePrivateKey();
+const privKey: string = dag4.keyStore.generatePrivateKey();
 ```
 ### Get the deposit DAG address 
 ```ts
-const dagAddress: string = dag.keyStore.getDagAddressFromPrivateKey(privKey);
+const dagAddress: string = dag4.keyStore.getDagAddressFromPrivateKey(privKey);
 ```
 ## Sign transactions online or offline
 Some security models require keeping signing keys, and thus the signing process, separated from transaction creation and network broadcast. Creating a transaction on Hypergraph is no different for online or offline. 
 ### To sign a transaction
 ```ts
-const tx = dag.account.generateSignedTransaction(toAddress, amount, fee)
+const tx = dag4.account.generateSignedTransaction(toAddress, amount, fee)
 ```
 
 Please note that the network will need to keep a proper transaction chain order. Transactions from the same address must be sent in the same order in which they were created; otherwise, they will face rejection. Every address state maintains an ordinal value and will be used to enforce this rule.
 
 ### Submit signed transactions to the network
 ```ts
-dag.network.loadBalancerApi.postTransaction(tx);
+dag4.network.loadBalancerApi.postTransaction(tx);
 ```

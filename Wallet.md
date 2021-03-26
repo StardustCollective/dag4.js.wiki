@@ -2,11 +2,11 @@ The following is a NodeJS example of using dag4 to access wallet features
 
 ### Configure for Main net
 ```ts
-import { dag } from '@stardust-collective/dag4';
+import { dag4 } from '@stardust-collective/dag4';
 import fetch from 'node-fetch';
 
-dag.di.useFetchHttpClient(fetch);
-dag.network.config({
+dag4.di.useFetchHttpClient(fetch);
+dag4.network.config({
    beUrl: 'https://block-explorer.constellationnetwork.io',
    lbUrl: 'http://lb.constellationnetwork.io:9000'
 })
@@ -16,8 +16,8 @@ dag.network.config({
 ```ts
 
  //unlock account with privateKey
- dag.account.loginPrivateKey(privateKey);
+ dag4.account.loginPrivateKey(privateKey);
 
- const balance = await dag.account.getBalance();
+ const balance = await dag4.account.getBalance();
 
 ```

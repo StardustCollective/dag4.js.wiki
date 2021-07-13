@@ -69,5 +69,5 @@ Please note that the network will need to keep a proper transaction chain order.
 
 ### Submit signed transactions to the network
 ```ts
-dag4.network.loadBalancerApi.postTransaction(tx);
+txHash = dag4.network.loadBalancerApi.postTransaction(tx);
 ```

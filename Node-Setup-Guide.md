@@ -9,7 +9,7 @@ Please see detailed guides for a few of the supported VPS providers in the links
 
 > [Digital Ocean (DO)](https://docs.google.com/document/d/12v2W-CAkEF-LqjA5p7oHvP6MGa6M1QbfqL7Qes44BDk/edit?usp=sharing)
 
-> [Amazon Web Services (AWS)](https://docs.google.com/document/d/1vcRq8fCLYlgGqf9zya2NY-cf_1fM3hvNRFKdEixlAuo/edit?usp=sharing)
+> [Amazon Web Services (AWS)](https://docs.google.com/document/d/11-YxZ85ABIkKFck-RjJ0-YzAKIQSBExti0QHnUOsGJE/edit?usp=sharing)
 
 Regardless of which provider you choose, the minimum VM requirements are:  
 > Ubuntu 18.04 (any version other than this is not supported)  

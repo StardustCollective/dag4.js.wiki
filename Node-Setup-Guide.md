@@ -21,7 +21,9 @@ Regardless of which provider you choose, the minimum VM requirements are:
 3. **Final Steps:** This [guide](https://docs.google.com/document/d/1G7d4KP9CdZgCWCG2AayHviTWoXsb94LwRgumLl8HGC4/edit?usp=sharing) will go through the final steps for your VM setup including backing up your node wallet private key and adding a security script.
 
 There's also some additional guides for tools which help with managing your node.
+
 [**Termius Setup Guide:**](https://docs.google.com/document/d/1oVgLfd1K3rAyfTMdT27hGPGn7lkS-hm67XxPuM1_fbg/edit?usp=sharing) Gives you access to manage your node from your phone.
+
 [**Filezilla:**](https://docs.google.com/document/d/1BUIjUbG4FRLkpWGc4PKgOowJ5HpRxpeLQlZBaeFvPZM/edit?usp=sharing) Gives you an easier way of backing up your node wallet private key.
 
 

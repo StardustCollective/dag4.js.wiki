@@ -1,6 +1,6 @@
 ### Welcome to the dag4.js wiki
 
-The following wiki relates to v1.1.x and below. Links to full documentation for v1.2.0 and above will be added shortly. 
+## The following wiki relates to v1.1.x and below. Links to full documentation for v1.2.0 and above will be added shortly. 
 
 
 ***
